@@ -2,16 +2,16 @@
   "sources": {
     "db": {
       "connected": true,
-      "day_count": 292
+      "day_count": 293
     },
     "ga4": {
       "connected": true,
-      "day_count": 292,
+      "day_count": 293,
       "status": "ok"
     }
   },
-  "latest_date": "2026-12-20",
-  "max_date": "2026-12-20",
+  "latest_date": "2026-12-21",
+  "max_date": "2026-12-21",
   "min_date": "2026-03-03",
   "available_dates": [
     "2026-03-03",
@@ -305,9 +305,25 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "db_days": [
+    {
+      "date": "2026-12-21",
+      "path": "../data/2026-12-21/daily_snapshot.json",
+      "collected_at": "2026-12-22T07:21:52.128280+09:00",
+      "summary": {
+        "membership_count": 117,
+        "session_entry_count": 0,
+        "invitations_created_count": 0,
+        "invitations_responded_count": 0,
+        "personal_session_count": 0,
+        "group_session_count": 0,
+        "personal_focus_seconds": 0,
+        "group_focus_seconds": 0
+      }
+    },
     {
       "date": "2026-12-20",
       "path": "../data/2026-12-20/daily_snapshot.json",
@@ -4690,6 +4706,43 @@
     }
   ],
   "ga_days": [
+    {
+      "date": "2026-12-21",
+      "path": "../data/ga/2026-12-21.json",
+      "status": "pending_integration",
+      "connected": false,
+      "collected_at": null,
+      "metrics": {
+        "active_users": null,
+        "new_users": null,
+        "sessions": null,
+        "engaged_sessions": null,
+        "average_engagement_time_sec": null,
+        "bounce_rate": null,
+        "retention_d1": null,
+        "retention_d7": null,
+        "retention_d30": null
+      },
+      "checklist": [
+        {
+          "item": "GA4 Property ID / 측정 ID 확인",
+          "done": false
+        },
+        {
+          "item": "서비스 계정 + Data API 권한",
+          "done": false
+        },
+        {
+          "item": "파이프라인 ga collector 구현",
+          "done": false
+        },
+        {
+          "item": "Secrets에 GA 인증정보 등록",
+          "done": false
+        }
+      ],
+      "note": "연동 전 placeholder. 실제 연동 후 metrics가 채워집니다."
+    },
     {
       "date": "2026-12-20",
       "path": "../data/ga/2026-12-20.json",
@@ -16724,6 +16777,21 @@
   "product_events_path": "./product_events.json",
   "days": [
     {
+      "date": "2026-12-21",
+      "path": "../data/2026-12-21/daily_snapshot.json",
+      "collected_at": "2026-12-22T07:21:52.128280+09:00",
+      "summary": {
+        "membership_count": 117,
+        "session_entry_count": 0,
+        "invitations_created_count": 0,
+        "invitations_responded_count": 0,
+        "personal_session_count": 0,
+        "group_session_count": 0,
+        "personal_focus_seconds": 0,
+        "group_focus_seconds": 0
+      }
+    },
+    {
       "date": "2026-12-20",
       "path": "../data/2026-12-20/daily_snapshot.json",
       "collected_at": "2026-12-21T04:00:49.938726+09:00",
@@ -21104,9 +21172,13 @@
       }
     }
   ],
-  "day_count": 292,
+  "day_count": 293,
   "catalog_path": "./metrics_catalog.json",
   "ga_events_days": [
+    {
+      "date": "2026-12-21",
+      "path": "../data/ga/2026-12-21_events.json"
+    },
     {
       "date": "2026-12-20",
       "path": "../data/ga/2026-12-20_events.json"
